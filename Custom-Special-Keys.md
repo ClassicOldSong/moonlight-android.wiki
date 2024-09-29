@@ -29,7 +29,7 @@ Fields explaination:
 - **name**: Mandatory, for showing the on the menu/OSK
 - **keys**: Mandatory, keys to be send in combination
 
-Key combinations will be executed in order, key codes are written in Windows [Virtual-Key Codes](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) in its HEX form or in "VK_*" string format.
+Key combinations will be executed in order, key codes are written in Windows [Virtual-Key Codes](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) in their HEX form or in "VK_*" string format.
 
 The above example translates into real world:
 
