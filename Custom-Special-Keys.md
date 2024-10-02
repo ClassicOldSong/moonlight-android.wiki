@@ -43,4 +43,4 @@ On screen special keys:
 
 If you don't know how to edit them manually, you can simply ask ChatGPT to add keys fitting your need by providing the above example to it.
 
-After you have modified the key list, you need to save it into a JSON(.json) file, then import them using `Import custom special button configuration file` option in Artemis's settings.
+After you have modified the key list, you need to save it into a JSON(.json) file, then import them using `Import Custom Keys` option in Artemis's settings.
