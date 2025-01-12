@@ -29,6 +29,8 @@ Fields explaination:
 - **name**: Mandatory, for showing the on the menu/OSK
 - **keys**: Mandatory, keys to be send in combination
 
+**Note**: Indents need to be typed in `tab`s, not spaces.
+
 Key combinations will be executed in order, key codes are written in Windows [Virtual-Key Codes](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) in their HEX form or in "VK_*" string format.
 
 The above example translates into real world:
